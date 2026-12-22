@@ -6,6 +6,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "esp_err.h"
+#include "usb/usb_host.h"
 
 #define STM32_UART_PORT UART_NUM_1
 #define STM32_UART_TX   GPIO_NUM_2

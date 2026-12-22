@@ -1,0 +1,7 @@
+dependencies:
+  idf:
+    version: ">=6.0"
+  espressif/usb:
+    version: "*"
+  espressif/usb_host_hid:
+    version: "*"
